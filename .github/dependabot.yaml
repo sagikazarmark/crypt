@@ -6,6 +6,11 @@ updates:
     schedule:
       interval: daily
     groups:
+      go:
+        patterns:
+          - "*"
+        exclude-patterns:
+          - "go.etcd.io/*"
       etcd:
         patterns:
           - "go.etcd.io/*"
@@ -14,3 +19,7 @@ updates:
     directory: /
     schedule:
       interval: daily
+    groups:
+      github-actions:
+        patterns:
+          - "*"
