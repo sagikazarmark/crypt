@@ -1,6 +1,6 @@
 module github.com/sagikazarmark/crypt
 
-go 1.23.8
+go 1.26.0
 
 require (
 	cloud.google.com/go/firestore v1.18.0
