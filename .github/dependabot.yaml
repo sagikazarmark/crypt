@@ -11,9 +11,13 @@ updates:
           - "*"
         exclude-patterns:
           - "go.etcd.io/*"
-      etcd:
+          - "go.opentelemetry.io/*"
+      go-etcd:
         patterns:
           - "go.etcd.io/*"
+      go-otel:
+        patterns:
+          - "go.opentelemetry.io/*"
 
   - package-ecosystem: github-actions
     directory: /
